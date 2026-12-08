@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblab4_model.a CMakeFiles/lab4_model.dir/src/menu.cpp.o
+/usr/bin/ranlib liblab4_model.a

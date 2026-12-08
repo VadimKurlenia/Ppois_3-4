@@ -1,0 +1,23 @@
+Start testing: Nov 24 09:21 +03
+----------------------------------------------------------
+1/1 Testing: lab4_tests
+1/1 Test: lab4_tests
+Command: "/home/vadim/Desktop/ppois_4/build/lab4_tests"
+Directory: /home/vadim/Desktop/ppois_4/build
+"lab4_tests" start time: Nov 24 09:21 +03
+Output:
+----------------------------------------------------------
+[PASS] sorts
+[PASS] graph
+[PASS] iterators
+[PASS] menu
+Suites: 4, failed: 0
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"lab4_tests" end time: Nov 24 09:21 +03
+"lab4_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 24 09:21 +03
